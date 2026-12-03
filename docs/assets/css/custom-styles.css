@@ -32,12 +32,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .home-fragment h1 {
-  font-size: 1.75rem;
+  font-size: 2rem;
   font-style: italic;
   font-weight: 400;
   margin: 0;
   text-align: center;
-  max-width: 24ch;
 }
 
 /* PDF embeds */
