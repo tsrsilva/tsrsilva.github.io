@@ -137,12 +137,14 @@ page-col: "#F7F3EA"
 text-col: "#2B2A26"
 link-col: "#3E5C4B"
 hover-col: "#2A3F34"
-navbar-col: "#2B2A26"
-navbar-text-col: "#2B2A26"
-navbar-border-col: "#2B2A26"
+
+navbar-col: "#0C3622"
+navbar-text-col: "#E3D1C4"
+navbar-border-col: "#0C3622"
+
 footer-col: "#EDE7DA"
-footer-text-col: "#F7F3EA"
-footer-link-col: "#3E5C4B"
+footer-text-col: "#1D2A21"
+footer-link-col: "#2B4033"
 footer-hover-col: "#2A3F34"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
