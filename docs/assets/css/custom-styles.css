@@ -23,10 +23,6 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* Homepage: single centered line */
-.page-heading h1:empty {
-  display: none;
-}
-
 .home-fragment {
   min-height: 55vh;
   display: flex;
