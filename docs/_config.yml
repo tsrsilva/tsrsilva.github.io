@@ -142,9 +142,9 @@ navbar-col: "#072215"
 navbar-text-col: "#E3D1C4"
 navbar-border-col: "#0C3622"
 
-footer-col: "#EDE7DA"
-footer-text-col: "#1D2A21"
-footer-link-col: "#2B4033"
+footer-col: "#072215"
+footer-text-col: "#E3D1C4"
+footer-link-col: "#3E5C4B"
 footer-hover-col: "#A9C6B6"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
