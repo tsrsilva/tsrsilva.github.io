@@ -1,6 +1,6 @@
 ---
 layout: page
-title: ""
+title: "Thiago S. R. Silva"
 ---
 
 <div class="home-fragment">
