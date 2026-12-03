@@ -145,7 +145,7 @@ navbar-border-col: "#0C3622"
 footer-col: "#EDE7DA"
 footer-text-col: "#1D2A21"
 footer-link-col: "#2B4033"
-footer-hover-col: "#2A3F34"
+footer-hover-col: "#A9C6B6"
 
 # Alternatively, the navbar, footer, and page background can be set to an image
 # instead of colour
