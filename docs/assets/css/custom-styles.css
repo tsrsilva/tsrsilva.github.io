@@ -24,7 +24,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Homepage: single centered line */
 .home-fragment {
-  min-height: 55vh;
+  min-height: 60vh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -40,10 +40,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .home-fragment hr {
-  width: 3rem;
+  width: 4rem;
   margin: 2.5rem auto 0;
   border: 0;
-  border-top: 1px solid #C8BFAF;
+  border-top: 1px solid #A8A090;
 }
 
 /* PDF embeds */
