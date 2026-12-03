@@ -133,12 +133,12 @@ navbar-var-length: false
 
 # Personalize the colours in your website. Colour values can be any valid CSS colour
 
-page-col: "#F7F3EA"
+page-col: "#E8DFC9"
 text-col: "#2B2A26"
 link-col: "#3E5C4B"
-hover-col: "#2A3F34"
+hover-col: "#A9C6B6"
 
-navbar-col: "#0C3622"
+navbar-col: "#072215"
 navbar-text-col: "#E3D1C4"
 navbar-border-col: "#0C3622"
 
