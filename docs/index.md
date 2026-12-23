@@ -5,7 +5,7 @@ title: "Thiago S. R. Silva"
 
 <style>
   .intro-header { display: none; }
-  main { padding-top: 100px; }
+  main { padding-top: 120px; }
   body > main {
     display: flex;
     flex-direction: column;
